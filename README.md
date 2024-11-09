@@ -41,6 +41,3 @@ python generate_captions_for_imgs.py
 ## Acknowledgement
  - A part of our work is based on [MarineGPT](https://github.com/hkust-vgd/MarineGPT).
 
-
-## Currently updating
-
