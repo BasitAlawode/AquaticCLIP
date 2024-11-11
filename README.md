@@ -1,10 +1,15 @@
 # AquaticCLIP: A Vision-Language Foundation Model for Underwater Scene Analysis
 
-![AquaticCLIP](./images/model.png)
+![AquaticCLIP](./images/model.png "Overview of AquaticCLIP architecture and training process.")
 
 
 ### Abstract
 The preservation of aquatic biodiversity is critical in mitigating the effects of climate change. Aquatic scene understanding plays a pivotal role in aiding marine scientists in their decision-making processes. In this paper, we introduce AquaticCLIP, a novel contrastive language-image pre-training model tailored for aquatic scene understanding. AquaticCLIP presents a new unsupervised learning framework that aligns images and text in aquatic environments, enabling tasks such as segmentation, classification, detection, and object counting. By leveraging our large-scale underwater image-text paired dataset without the need for ground-truth annotations, our model enriches existing vision-language models in the aquatic domain. For this purpose, we construct a 2 million underwater image-text paired dataset using heterogeneous resources including YouTube, Netflix, NatGeo, etc. To fine-tune AquaticCLIP, we propose a prompt-guided vision encoder that progressively aggregates patch features via learnable prompts, while a vision-guided mechanism enhances the language encoder by incorporating visual context. The model is optimized through a contrastive pre-training loss to align visual and textual modalities. AquaticCLIP achieves notable performance improvements in zero-shot settings across multiple underwater computer vision tasks, outperforming existing methods in both robustness and interpretability. Our model sets a new benchmark for vision-language applications in underwater environments. 
+
+## Two (2) Million Image-Text Paired Dataset Creation
+Construction and cleaning process of our proposed 2 million image-text paired dataset used for the pre-training of our AquaticCLIP model.
+
+![Two (2) Million Image-Text Paired Dataset](./images/image_caption_gen.png "2 Million Image-Text Paired Dataset.")
 
 ## Environment Setup 
 
@@ -37,6 +42,67 @@ in this link should be downloaded.
 python generate_captions_for_imgs.py
 ```
 
+Unsupervised image and instance levels captions generation processes on a sample image using our object detector MRegionCLIP and MarineGPT:
+
+<table align="center" border="0">
+  <tr>
+    <th><div align="center">
+  <img src="images/image_text_gen1.png" width="400px" />
+</div></th>
+    <th><div align="center">
+  <img src="images/image_text_gen2.png" width="420px" />
+</div></th>
+  </tr>
+</table>
+
+
+## AquaticCLIP Training and Downstream Analysis
+
+![AquaticCLIP Training](./images/intro.png "AquaticCLIP Training and Inference.")
+
+1. Step 1: Two Million Aquatic Image-Text Pairs. The dataset consists of paired aquatic images and enriched textual descriptions, which serve as input to the model. 
+2. Step 2: Contrastive Loss Pretraining. Text and image pairs are processed by a text encoder and an image encoder. The embeddings are aligned through contrastive loss, reducing the distance between matching pairs and improving the model's ability to associate images with their corresponding textual descriptions. 
+3. Step 3: Downstream Analysis.
+
+### Text Encoder
+
+
+### Image Encoder
+
+
+### Image - Text Caption Cleaning
+
+### Prompt-Guided Vision Encoder (PGVE)
+
+
+### Vision-Guided Text Encoder (VGTE)
+
+### Cross-modal Contrastive Pre-training
+
+### Downstream Analysis:
+
+<table align="center" border="0">
+  <tr>
+    <th><div align="center">
+    <p>Instance Segmentation</p>
+  <img src="images/Results_Inst.png" width="425px" />
+</div></th>
+    <th><div align="center">
+    <p>Semantic Segmentation</p>
+  <img src="images/Results_sem.png" width="400px" />
+</div></th>
+  </tr>
+  <tr>
+    <th><div align="center">
+    <p>Object Counting</p>
+  <img src="images/Results_count.png" width="400px" />
+</div></th>
+    <th><div align="center">
+    <p>Object Detection</p>
+  <img src="images/Results_Det.png" width="440px" />
+</div></th>
+  </tr>
+</table>
 
 ## Acknowledgement
  - A part of our work is based on [MarineGPT](https://github.com/hkust-vgd/MarineGPT).
