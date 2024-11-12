@@ -63,23 +63,18 @@ Unsupervised image and instance levels captions generation processes on a sample
 1. Step 1: Two Million Aquatic Image-Text Pairs. The dataset consists of paired aquatic images and enriched textual descriptions, which serve as input to the model. 
 2. Step 2: Contrastive Loss Pretraining. Text and image pairs are processed by a text encoder and an image encoder. The embeddings are aligned through contrastive loss, reducing the distance between matching pairs and improving the model's ability to associate images with their corresponding textual descriptions. 
 3. Step 3: Downstream Analysis.
+4. Open and run ```train_inference.ipynb```.
 
-### Text Encoder
+Note: train_inference.ipynb contains our implementations of the following:
+- Text Encoder
+- Image Encoder
+- Image - Text Caption Cleaning
+- Prompt-Guided Vision Encoder (PGVE)
+- Vision-Guided Text Encoder (VGTE)
+- Cross-modal Contrastive Pre-training
+- Downstream Analysis
 
-
-### Image Encoder
-
-
-### Image - Text Caption Cleaning
-
-### Prompt-Guided Vision Encoder (PGVE)
-
-
-### Vision-Guided Text Encoder (VGTE)
-
-### Cross-modal Contrastive Pre-training
-
-### Downstream Analysis:
+## Results
 
 <table align="center" border="0">
   <tr>
