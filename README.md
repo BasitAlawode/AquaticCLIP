@@ -11,6 +11,9 @@ Construction and cleaning process of our proposed 2 million image-text paired da
 
 ![Two (2) Million Image-Text Paired Dataset](./images/image_caption_gen.png "2 Million Image-Text Paired Dataset.")
 
+## Sample Image-Caption Pair
+![Image-Caption Pair](./images/image_caption_pair.png "Image-Caption Pair.")
+
 ## Environment Setup 
 
 This setup is tested only on Linux.
@@ -100,5 +103,5 @@ Note: train_inference.ipynb contains our implementations of the following:
 </table>
 
 ## Acknowledgement
- - A part of our work is based on [MarineGPT](https://github.com/hkust-vgd/MarineGPT).
+ - A part of our work is based on [MarineGPT](https://github.com/hkust-vgd/MarineGPT) and [RegionCLIP](https://github.com/microsoft/RegionCLIP).
 
