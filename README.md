@@ -114,3 +114,18 @@ Note: train_inference.ipynb contains our implementations of the following:
 ## Acknowledgement
  - A part of our work is based on [MarineGPT](https://github.com/hkust-vgd/MarineGPT) and [RegionCLIP](https://github.com/microsoft/RegionCLIP).
 
+## Citation
+
+If you find our work useful for your research, please consider citing:
+
+```bibtex
+@article{alawode2025aquaticclip,
+  title={AquaticCLIP: A Vision-Language Foundation Model for Underwater Scene Analysis}, 
+  author={Basit Alawode and Iyyakutti Iyappan Ganapathi and Sajid Javed and Naoufel Werghi and Mohammed Bennamoun and Arif Mahmood},
+  year={2025},
+  eprint={2502.01785},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2502.01785}, 
+}
+```
