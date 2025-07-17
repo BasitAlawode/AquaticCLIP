@@ -14,6 +14,15 @@ Construction and cleaning process of our proposed 2 million image-text paired da
 ## Sample Image-Caption Pair
 ![Image-Caption Pair](./images/image_caption_pair.png "Image-Caption Pair.")
 
+### The Dataset Download
+
+A large chunk of our dataset is still private. We are working on the copyright. Once resolved, the full dataset will be made public. 
+
+In the meantime, please find below the link parts of the dataset with over 65,000 image-caption pair.
+
+ - [Images Link](https://drive.google.com/file/d/1LE6XoQQaM-RPAvV-JYsP9Tfjj3_uLF05/view?usp=sharing) - Size: 14.23 GB.
+ - [Captions Link](https://drive.google.com/file/d/1ZJA4isolW4_pKwQdKKkmkCbkdkN7buoa/view?usp=sharing) - Size: 23 MB.
+
 ## Environment Setup 
 
 This setup is tested only on Linux.
